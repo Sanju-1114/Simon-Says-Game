@@ -5,6 +5,7 @@ let level = 0;
 let h2 = document.querySelector('h2');
 let btns = ['yellow','red','green','purple'];
 let hsc = 0;
+
 document.addEventListener('keypress',function(){
     if(started == false){
         console.log("game started");
